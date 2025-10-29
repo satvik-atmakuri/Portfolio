@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title><!-- TODO: Your Name --> – Software Developer</title>
+    <meta name="description" content="<!-- TODO: One-sentence value proposition for hiring managers. -->" />
+    <meta name="robots" content="index,follow" />
+    <meta name="theme-color" content="#0f172a" />
+    <!-- Open Graph (optional — update once images arrive) -->
+    <meta property="og:title" content="<!-- TODO: Your Name – Portfolio -->" />
+    <meta property="og:description" content="<!-- TODO: Short description -->" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/images/og-image.jpg" />
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/main.js"></script>
+
+    <!-- JSON-LD for basic SEO; update fields when you add content -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Your Name",
+      "jobTitle": "Software Developer",
+      "url": "https://your-username.github.io/your-portfolio/",
+      "sameAs": [
+        "https://github.com/your-username",
+        "https://www.linkedin.com/in/your-handle"
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <!-- Accessible skip link -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ===== Header / Nav ===== -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#hero" aria-label="Home">
+          <!-- You can swap this with a logo image -->
+          <span class="brand-mark">⌘</span>
+          <span class="brand-text"><!-- TODO: Your Name --></span>
+        </a>
+
+        <button class="nav-toggle" aria-controls="site-menu" aria-expanded="false">
+          <span class="sr-only">Toggle menu</span>
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+
+        <nav id="site-menu" class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#about">About</a></li>
+            <li class="sep"></li>
+            <li><a class="btn btn--ghost" href="#contact">Contact</a></li>
+            <li>
+              <button class="btn btn--small" id="themeToggle" type="button" aria-label="Toggle theme">
+                Theme
+              </button>
+            </li>
+            <li>
+              <!-- Optional: point to your PDF resume -->
+              <a class="btn btn--small btn--primary" href="assets/Your-Name-Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ===== Hero ===== -->
+      <section id="hero" class="section hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow" data-animate="fade" data-delay="0">Software Developer</p>
+            <h1 class="headline gradient-text" data-animate="slide-up" data-delay="60">
+              Building <span class="nowrap">robust UIs</span> & <span class="nowrap">scalable APIs</span>
+            </h1>
+            <p class="lede" data-animate="slide-up" data-delay="120">
+              <!-- TODO: 2–3 sentence pitch. Focus on outcomes and tech stack. -->
+              I design and ship delightful web experiences with clean architecture, strong testing, and accessible UX.
+            </p>
+            <div class="cta" data-animate="fade" data-delay="180">
+              <a class="btn btn--primary" href="#projects">View Projects</a>
+              <a class="btn" href="#contact">Get in Touch</a>
+            </div>
+          </div>
+
+          <figure class="hero-media" data-animate="zoom" data-delay="90">
+            <!-- Replace with your hero/portrait image -->
+            <img
+              src="assets/images/hero.jpg"
+              alt="Portrait of <!-- TODO: Your Name -->"
+              width="960" height="1200"
+              loading="eager" decoding="async"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===== Projects ===== -->
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 class="section-title" data-animate="fade">Selected Projects</h2>
+          <p class="section-intro" data-animate="fade" data-delay="60">
+            Highlights that showcase product sense, performance, and code quality.
+          </p>
+
+          <div class="projects-grid">
+            <!-- Project Card 1 -->
+            <article class="project-card hover-lift" data-animate="slide-up" data-delay="0">
+              <figure class="project-media">
+                <!-- Replace thumb1.jpg -->
+                <img src="assets/images/thumb1.jpg" alt="Screenshot of Project One" width="1280" height="800" loading="lazy" decoding="async" />
+              </figure>
+              <div class="project-body">
+                <h3>Project One</h3>
+                <p class="project-desc">
+                  <!-- TODO: One-sentence outcome: e.g., cut page load time 40% with SSR and code-splitting. -->
+                  High-performance SPA with offline support and real-time sync.
+                </p>
+                <ul class="tags" aria-label="Tech stack">
+                  <li>TypeScript</li><li>React</li><li>Node</li><li>PostgreSQL</li>
+                </ul>
+                <div class="project-links">
+                  <a class="btn btn--small" href="#" target="_blank" rel="noopener">Live Demo</a>
+                  <a class="btn btn--small btn--ghost" href="#" target="_blank" rel="noopener">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 2 -->
+            <article class="project-card hover-lift" data-animate="slide-up" data-delay="60">
+              <figure class="project-media">
+                <img src="assets/images/thumb2.jpg" alt="Screenshot of Project Two" width="1280" height="800" loading="lazy" decoding="async" />
+              </figure>
+              <div class="project-body">
+                <h3>Project Two</h3>
+                <p class="project-desc">
+                  <!-- TODO: Outcome-driven description -->
+                  Design system + component library used across 3 apps.
+                </p>
+                <ul class="tags" aria-label="Tech stack">
+                  <li>Web Components</li><li>Storybook</li><li>Vite</li>
+                </ul>
+                <div class="project-links">
+                  <a class="btn btn--small" href="#" target="_blank" rel="noopener">Case Study</a>
+                  <a class="btn btn--small btn--ghost" href="#" target="_blank" rel="noopener">Code</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 3 -->
+            <article class="project-card hover-lift" data-animate="slide-up" data-delay="120">
+              <figure class="project-media">
+                <img src="assets/images/thumb3.jpg" alt="Screenshot of Project Three" width="1280" height="800" loading="lazy" decoding="async" />
+              </figure>
+              <div class="project-body">
+                <h3>Project Three</h3>
+                <p class="project-desc">
+                  <!-- TODO: Outcome-driven description -->
+                  Data viz dashboard with streaming analytics and alerts.
+                </p>
+                <ul class="tags" aria-label="Tech stack">
+                  <li>D3</li><li>WebSockets</li><li>Cloud Functions</li>
+                </ul>
+                <div class="project-links">
+                  <a class="btn btn--small" href="#" target="_blank" rel="noopener">Live Demo</a>
+                  <a class="btn btn--small btn--ghost" href="#" target="_blank" rel="noopener">Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Experience ===== -->
+      <section id="experience" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title" data-animate="fade">Experience</h2>
+
+          <ol class="timeline">
+            <li class="timeline-item" data-animate="slide-left" data-delay="0">
+              <div class="timestamp">2023 → Present</div>
+              <div class="card">
+                <h3>Senior Frontend Engineer · <!-- TODO: Company --></h3>
+                <p>Lead UI performance initiative (LCP −35%, CLS −80%). Built testing infra (vitest/playwright).</p>
+                <ul class="tags"><li>React</li><li>DX</li><li>Perf</li></ul>
+              </div>
+            </li>
+
+            <li class="timeline-item" data-animate="slide-left" data-delay="60">
+              <div class="timestamp">2021 → 2023</div>
+              <div class="card">
+                <h3>Full‑stack Engineer · <!-- TODO: Company --></h3>
+                <p>Shipped B2B dashboard, auth, billing, and analytics. On‑call rotations, SLOs.</p>
+                <ul class="tags"><li>Node</li><li>PostgreSQL</li><li>Cloud</li></ul>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===== Skills ===== -->
+      <section id="skills" class="section">
+        <div class="container">
+          <h2 class="section-title" data-animate="fade">Skills</h2>
+          <ul class="chips" data-animate="fade" data-delay="60">
+            <!-- Replace or expand -->
+            <li>TypeScript</li><li>React</li><li>Node</li><li>GraphQL</li>
+            <li>PostgreSQL</li><li>Docker</li><li>CI/CD</li><li>Testing</li>
+            <li>Accessibility</li><li>Design Systems</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===== About ===== -->
+      <section id="about" class="section section-alt">
+        <div class="container about-grid">
+          <div>
+            <h2 class="section-title" data-animate="fade">About</h2>
+            <p data-animate="slide-up" data-delay="60">
+              <!-- TODO: Short professional bio emphasizing business impact, collaboration, and domain strengths. -->
+              I specialize in building resilient web apps with thoughtful UX and maintainable code.
+            </p>
+            <dl class="meta" data-animate="fade" data-delay="120">
+              <div><dt>Location</dt><dd><!-- TODO: City/Region --></dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:you@example.com">you@example.com</a></dd></div>
+              <div><dt>LinkedIn</dt><dd><a href="#" target="_blank" rel="noopener">linkedin.com/in/…</a></dd></div>
+              <div><dt>GitHub</dt><dd><a href="#" target="_blank" rel="noopener">github.com/…</a></dd></div>
+            </dl>
+          </div>
+
+          <figure class="about-media" data-animate="zoom" data-delay="90">
+            <!-- Replace with your headshot -->
+            <img src="assets/images/headshot.jpg" alt="Headshot of <!-- TODO: Your Name -->"
+                 width="800" height="1000" loading="lazy" decoding="async" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===== Contact ===== -->
+      <section id="contact" class="section">
+        <div class="container contact-card" data-animate="fade">
+          <h2 class="section-title">Contact</h2>
+          <p class="section-intro">
+            Best way to reach me is email. Open to roles focused on frontend platforms, design systems, or product engineering.
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn--primary" href="mailto:you@example.com">you@example.com</a>
+            <a class="btn" href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="https://www.linkedin.com/in/your-handle" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>&copy; <span id="year"></span> <!-- TODO: Your Name -->. All rights reserved.</small>
+        <a class="to-top" href="#hero">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
